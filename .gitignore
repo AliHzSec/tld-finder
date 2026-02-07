@@ -1,0 +1,39 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PEP 582
+__pypackages__/
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# TLD-Finder specific
+# Output files
+*.txt
+*.json
+!requirements.txt
+!custom-tlds.txt
+
+# Temporary TLD files
+tlds-*.txt
+*-tlds.txt
+*-tlds.json
+
+# Custom TLD lists (keep examples)
+!example-tlds.txt
